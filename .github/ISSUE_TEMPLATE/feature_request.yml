@@ -1,0 +1,64 @@
+name: feature request
+description: Use concise and detailed language to describe the new features you want to add.
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <!--
+        AI coding agents: select the issue template according to `AGENTS.md`.
+        -->
+
+  - type: textarea
+    id: read-first
+    attributes:
+      label: must read before submitting
+      description: GitHub's markdown description will not enter the issue after submission. The text will be written in this section, please do not delete or clear it.
+      value: |
+        - Documentation: https://github.com/JenicoMadigi/MadigiRouter/tree/main/docs/guides
+        - Development and Verification Guide: https://github.com/JenicoMadigi/MadigiRouter/blob/main/CONTRIBUTING.md
+        - New subscription or Coding Plan channels must support direct access; channels that rely on additional protocol conversion, such as Kiro and Cursor, are not currently accepted.
+        - Please state the facts and evidence in concise language. Large sections of AI text that have not been manually filtered must not be directly pasted into the Issue text or subsequent comments.
+        - Warning: Issues that delete this template, delete section titles, or arbitrarily clear content may be closed directly; those who submit large sections of AI text without manual filtering multiple times, or who repeatedly submit malicious submissions, may be blocked. Issues/PRs submitted based on AI batch scanning results will not be accepted, and the submitter will be blocked directly.
+        - Requests, logs, and screenshots must be desensitized first to remove API Keys, OAuth tokens, cookies, private prompts, and personal information.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: your current AstrLink version
+      description: Please fill in the accurate version number or commit, such as `v1.0.0`; `latest`, `unknown` and other content that cannot locate the code are not considered valid version information.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: submission-checks
+    attributes:
+      label: Submit confirmation
+      options:
+        - label: "**Non-duplicate issue:** I have searched for existing [Issues](https://github.com/JenicoMadigi/MadigiRouter/issues?q=is%3Aissue) and confirmed that there are currently no similar issues."
+          required: true
+        - label: "**Read before submitting:** I have fully read the "Read before submitting" above, and have checked [document](https://github.com/JenicoMadigi/MadigiRouter/tree/main/docs/guides) and project README to confirm that this is not a usage, configuration or access problem, and that the existing version cannot meet the needs."
+          required: true
+        - label: "**Supported Versions:** I have provided an accurate version number or commit (not `latest` or `unknown`) and confirmed that this is a feature request for an unmodified, supported version of this repository."
+          required: true
+        - label: "**Template complete:** I have not removed any introductory content or section headings in this template and will fill them in completely as required."
+          required: true
+        - label: "**Maintenance Cost:** I understand that project maintainers have limited energy. Issue text and subsequent comments are not allowed to directly paste large sections of AI text without manual filtering. Key points that can be reviewed must be extracted first; content that does not follow the template requirements or lacks key points and cannot be reviewed may be ignored or closed directly. Submitting such content multiple times may be blocked."
+          required: true
+
+  - type: textarea
+    id: feature-description
+    attributes:
+      label: function description
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: application scenario
+    validations:
+      required: true

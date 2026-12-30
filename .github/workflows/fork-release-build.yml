@@ -1,0 +1,39 @@
+name: Fork release build
+
+# Builds the v<x.y.z> platform packages for a tag without the upstream-repo
+# gate of release.yml. Dispatch with the tag (e.g. v1.2.0); the workflows
+# upload verified artifacts which are then attached to the GitHub Release.
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Release tag to build packages for (e.g. v1.2.0)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fork-release-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    uses: ./.github/workflows/windows-package.yml
+    with:
+      release_tag: ${{ inputs.release_tag }}
+    secrets: inherit
+
+  macos-intel:
+    uses: ./.github/workflows/macos-package.yml
+    with:
+      release_tag: ${{ inputs.release_tag }}
+      arch: x86_64
+    secrets: inherit
+
+  linux:
+    uses: ./.github/workflows/linux-package.yml
+    with:
+      release_tag: ${{ inputs.release_tag }}
+    secrets: inherit

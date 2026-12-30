@@ -1,0 +1,48 @@
+name: OTA catalog
+
+# Rebuilds ota/catalog/catalog.json from the repository's GitHub Releases
+# after every release is published. Clients poll that static file (served by
+# raw.githubusercontent.com, outside the REST API rate limit); the SHA-256 of
+# every asset is GitHub's own release-asset digest.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ota-catalog
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: ota/go.mod
+          cache-dependency-path: ota/go.mod
+      - name: Regenerate the OTA catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd ota
+          go run ./cmd/mar-ota github-catalog -repo "${{ github.repository }}" -out catalog/catalog.json
+      - name: Commit the refreshed catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ota/catalog/catalog.json
+          if git diff --cached --quiet; then
+            echo "catalog is already up to date"
+            exit 0
+          fi
+          git commit -m "chore(ota): refresh GitHub OTA catalog"
+          git push

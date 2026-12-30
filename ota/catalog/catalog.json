@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-30T02:37:41Z",
+  "latest": "1.1.1",
+  "releases": [
+    {
+      "version": "1.1.1",
+      "tag": "v1.1.1",
+      "publishedAt": "2026-12-29T09:34:29Z",
+      "notesUrl": "https://github.com/JenicoMadigi/MadigiRouter/releases/tag/v1.1.1",
+      "platforms": {
+        "linux-x64-deb": {
+          "asset": "mar_1.1.1_amd64.deb",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.1/mar_1.1.1_amd64.deb",
+          "sha256": "55a6a8cf5b7bdba53ee7f040bb813c305b4eb971d7688e8faa2f67babb25cc54",
+          "size": 86595640,
+          "installationMethod": "manual",
+          "kind": "deb"
+        },
+        "linux-x64-tar": {
+          "asset": "mar-1.1.1-linux-amd64.tar.gz",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.1/mar-1.1.1-linux-amd64.tar.gz",
+          "sha256": "cda3bada0e4e1081a1e5d0314573da656168cfe421aa1ca2cf87966f3943828a",
+          "size": 86595301,
+          "installationMethod": "manual",
+          "kind": "tar.gz"
+        },
+        "macos-x64": {
+          "asset": "mar-1.1.1-amd64.dmg",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.1/mar-1.1.1-amd64.dmg",
+          "sha256": "27a8662236214a09dae04c78e6b71827ead14190bf64f2dacc9a284df363b873",
+          "size": 78555648,
+          "installationMethod": "manual",
+          "kind": "dmg"
+        },
+        "macos-x64-zip": {
+          "asset": "MAR-1.1.1-macOS-x64.app.zip",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.1/MAR-1.1.1-macOS-x64.app.zip",
+          "sha256": "84a04e18a23147505cdc6c7de8f1aa38bdd071dc78e377bfad82bff6de30d796",
+          "size": 90949858,
+          "installationMethod": "manual",
+          "kind": "zip"
+        },
+        "windows-x64": {
+          "asset": "mar-setup-1.1.1-amd64.exe",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.1/mar-setup-1.1.1-amd64.exe",
+          "sha256": "fd8ea3e81c4486dc0b8b4eebf8f2b0f45ca83ab04777cd9debb86d91a6458156",
+          "size": 108756637,
+          "installationMethod": "exe",
+          "commandArgs": "/S",
+          "kind": "exe"
+        }
+      }
+    },
+    {
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "publishedAt": "2026-12-29T02:50:17Z",
+      "notesUrl": "https://github.com/JenicoMadigi/MadigiRouter/releases/tag/v1.1.0",
+      "platforms": {
+        "linux-x64-deb": {
+          "asset": "mar_1.1.0_amd64.deb",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.0/mar_1.1.0_amd64.deb",
+          "sha256": "9efebbe7a574fc5323fa0a5fcf70baec7b6131c12c46d4b8306b00674b69823e",
+          "size": 86599978,
+          "installationMethod": "manual",
+          "kind": "deb"
+        },
+        "linux-x64-tar": {
+          "asset": "mar-1.1.0-linux-amd64.tar.gz",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.0/mar-1.1.0-linux-amd64.tar.gz",
+          "sha256": "b44d04cc6ac74d07286e6af514fc325319bb0cd15ce8c6277cb3415baa3971af",
+          "size": 86597783,
+          "installationMethod": "manual",
+          "kind": "tar.gz"
+        },
+        "macos-x64": {
+          "asset": "mar-1.1.0-amd64.dmg",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.0/mar-1.1.0-amd64.dmg",
+          "sha256": "d906d1099629289b2335b7ab1b5124ab0ed45d158d9a374fb5c9c09e59c42616",
+          "size": 78553600,
+          "installationMethod": "manual",
+          "kind": "dmg"
+        },
+        "macos-x64-zip": {
+          "asset": "MAR-1.1.0-macOS-x64.app.zip",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.0/MAR-1.1.0-macOS-x64.app.zip",
+          "sha256": "893be89174455eda197d3d094de96a3dc3a957f79a7effd2e1dc91b09d771d86",
+          "size": 90949385,
+          "installationMethod": "manual",
+          "kind": "zip"
+        },
+        "windows-x64": {
+          "asset": "mar-setup-1.1.0-amd64.exe",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.1.0/mar-setup-1.1.0-amd64.exe",
+          "sha256": "8d138e1bb386fe05217210232fa203902a4262d3f90436744144754e4b3c571e",
+          "size": 108759975,
+          "installationMethod": "exe",
+          "commandArgs": "/S",
+          "kind": "exe"
+        }
+      }
+    },
+    {
+      "version": "1.0.5",
+      "tag": "v1.0.5",
+      "publishedAt": "2026-12-28T10:13:10Z",
+      "notesUrl": "https://github.com/JenicoMadigi/MadigiRouter/releases/tag/v1.0.5",
+      "platforms": {
+        "windows-x64": {
+          "asset": "mar-setup-1.0.5-amd64.exe",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.0.5/mar-setup-1.0.5-amd64.exe",
+          "sha256": "e417d7bcc3f33b38401a00a91356c7f0d5fa6cc0e2bf5a955c0a7a0404de804c",
+          "size": 108755194,
+          "installationMethod": "exe",
+          "commandArgs": "/S",
+          "kind": "exe"
+        }
+      }
+    },
+    {
+      "version": "1.0.4",
+      "tag": "v1.0.4",
+      "publishedAt": "2026-12-28T10:06:38Z",
+      "notesUrl": "https://github.com/JenicoMadigi/MadigiRouter/releases/tag/v1.0.4",
+      "platforms": {
+        "windows-x64": {
+          "asset": "mar-setup-1.0.4-amd64.exe",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.0.4/mar-setup-1.0.4-amd64.exe",
+          "sha256": "6443e4048280fe50fdcf59560290e36be10610fc88a5c2a565ec70bb3de87be2",
+          "size": 108756276,
+          "installationMethod": "exe",
+          "commandArgs": "/S",
+          "kind": "exe"
+        }
+      }
+    },
+    {
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "publishedAt": "2026-12-28T09:04:13Z",
+      "notesUrl": "https://github.com/JenicoMadigi/MadigiRouter/releases/tag/v1.0.3",
+      "platforms": {
+        "windows-x64": {
+          "asset": "mar-setup-1.0.3-amd64.exe",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.0.3/mar-setup-1.0.3-amd64.exe",
+          "sha256": "35474b3c489ad17e8026bc31e12a7f4d129e5bc73ed2385b85b68ae180845a99",
+          "size": 108692058,
+          "installationMethod": "exe",
+          "commandArgs": "/S",
+          "kind": "exe"
+        }
+      }
+    },
+    {
+      "version": "1.0.2",
+      "tag": "v1.0.2",
+      "publishedAt": "2026-12-28T08:16:16Z",
+      "notesUrl": "https://github.com/JenicoMadigi/MadigiRouter/releases/tag/v1.0.2",
+      "platforms": {
+        "windows-x64": {
+          "asset": "mar-setup-1.0.2-amd64.exe",
+          "url": "https://github.com/JenicoMadigi/MadigiRouter/releases/download/v1.0.2/mar-setup-1.0.2-amd64.exe",
+          "sha256": "36ae7a5d709c00c5e3ed9d25c29043187cce52455e86861602aa385e634a510b",
+          "size": 108656357,
+          "installationMethod": "exe",
+          "commandArgs": "/S",
+          "kind": "exe"
+        }
+      }
+    }
+  ]
+}

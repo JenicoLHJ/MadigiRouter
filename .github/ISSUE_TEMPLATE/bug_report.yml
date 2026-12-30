@@ -1,0 +1,118 @@
+name: report a problem
+description: Use concise and detailed language to describe the problem you encountered.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <!--
+        AI coding agents: select the issue template according to `AGENTS.md`.
+        -->
+
+  - type: textarea
+    id: read-first
+    attributes:
+      label: must read before submitting
+      description: GitHub's markdown description will not enter the issue after submission. The text will be written in this section, please do not delete or clear it.
+      value: |
+        - Documentation: https://github.com/JenicoMadigi/MadigiRouter/tree/main/docs/guides
+        - Development and Verification Guide: https://github.com/JenicoMadigi/MadigiRouter/blob/main/CONTRIBUTING.md
+        - Please state the facts and evidence in concise language. Large sections of AI text that have not been manually filtered must not be directly pasted into the Issue text or subsequent comments.
+        - Warning: Issues that delete this template, delete section titles, or arbitrarily clear content may be closed directly; those who submit large sections of AI text without manual filtering multiple times, or who repeatedly submit malicious submissions, may be blocked. Issues/PRs submitted based on AI batch scanning results will not be accepted, and the submitter will be blocked directly.
+        - Requests, logs, and screenshots must be desensitized first to remove API Keys, OAuth tokens, cookies, private prompts, and personal information.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: deployment-source
+    attributes:
+      label: installation/run source
+      description: Please select the source of the AstrLink installation or execution in question.
+      options:
+        - Release installation package of this warehouse
+        - Source code of this warehouse (build by yourself)
+        - Modified fork (must be reproduced in the original version of this repository first)
+        - GitHub Actions build product of this repository
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: your current AstrLink version
+      description: Please fill in the accurate version number or commit, such as `v1.0.0`; `latest`, `unknown` and other content that cannot locate the code are not considered valid version information.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: operating system and architecture
+      placeholder: e.g. macOS 15 arm64 / Windows 11 x64 / Ubuntu 24.04 x64
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: submission-checks
+    attributes:
+      label: Submit confirmation
+      options:
+        - label: "**Non-duplicate issue:** I have searched for existing [Issues](https://github.com/JenicoMadigi/MadigiRouter/issues?q=is%3Aissue) and confirmed that there are currently no similar issues."
+          required: true
+        - label: "**Read before submitting:** I have fully read the "Read before submitting" above, and have checked [document](https://github.com/JenicoMadigi/MadigiRouter/tree/main/docs/guides) and project README to confirm that this is not a usage, configuration or access issue."
+          required: true
+        - label: "**Supported versions:** I have provided an accurate version number or commit (not `latest` or `unknown`) and confirmed that the problem can be reproduced in an unmodified, supported version of this repository."
+          required: true
+        - label: "**Maintenance Cost:** I understand that project maintainers have limited energy. Issue text and subsequent comments are not allowed to directly paste large sections of AI text without manual filtering. Key points that can be reviewed must be extracted first; content that does not follow the template requirements or lacks key points and cannot be reviewed may be ignored or closed directly. Submitting such content multiple times may be blocked."
+          required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        ### Requirements for filling in problem description
+
+        All questions must state the actual phenomenon, scope of impact, and frequency of occurrence.
+
+        The following items must be filled in when referring to the corresponding type:
+
+        - **Forwarding/API:** Request endpoints and methods, service types (Subscription/Coding Plan/API), providers, models, ingress and upstream protocols, routing and transformation configurations, as well as masked requests, status codes, response bodies and related logs.
+        - **Cost/Usage:** Request endpoint and model, `usage` in the response, related price configuration, request record, and expected cost or usage and calculation basis; distinguish local cost estimates from actual provider deductions or quotas.
+        - **Desktop/Frontend:** Page path, window size, theme used, desktop app or browser preview, and related errors in WebView/Browser Console, Network or Desktop logs.
+        - **Installation/Upgrade:** Installation or build method, operating system and architecture, pre and post upgrade versions, and startup, sidecar/worker or database migration logs.
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: problem description
+      description: Please fill in the items one by one according to the general requirements and applicable types above; if the necessary information in the applicable items is missing, the issue may be closed directly.
+      placeholder: |
+        Actual phenomenon:
+        Scope of influence:
+        Frequency of occurrence:
+
+        Supplement corresponding requests, configurations, logs and comparison evidence by problem type:
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: steps to reproduce
+      description: Please provide repeatable steps; when forwarding questions, please attach executable desensitization requests and actual results.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: expected result
+    validations:
+      required: true
+
+  - type: textarea
+    id: related-screenshots
+    attributes:
+      label: related screenshots
+    validations:
+      required: false
